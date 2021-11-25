@@ -4,5 +4,6 @@
 - Python Django kommt zum Einsatz
 - Die erste Aufgabe
  > DB entwerfen
+
  > Django-Projekt erstellen
 
