@@ -32,6 +32,7 @@
 - written_on enthält die Zeitstempel eines Beitrags.
 - pinned hat die Datentyp 'boolean' und sagt, ob ein Beitrag vom Moderator(admin) ganz oben angeheftet werden soll.
 - attached_type sagt welche Datentyp die Daten im Anhang hat.
+- attached enthält selbst die angehängte Data.
 
 ## **comments**
 ### Schema
