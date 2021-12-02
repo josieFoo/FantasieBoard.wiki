@@ -7,3 +7,7 @@
 
  > Django-Projekt erstellen
 
+# Protokoll 26. Nov. 2021
+- Datenbankentwurf steht.
+- Entwicklungsumgebung eingerichtet.
+- Models sollen erstellt werden.
