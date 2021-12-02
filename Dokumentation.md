@@ -17,7 +17,7 @@
 - **users**(<u>id</u>, <u>pseudo_name</u>, superuser, created_at, mail_adress, password)
 ### Beschreibung
 - Die Tabelle 'users' enthält die Liste von allen Usern.
-- id, pseudo_name sind Primärschlüssel.
+- id, pseudo_name sind Primärschlüssel. pseudo_name ist ein Anzeigename, der auf dem Community Board angezeig wird, und ebenfalls einzigartig.
 - superuser hat die Datentyp 'boolean' und sagt, ob der User die oberste Berechtigung(Benennung von Admin etc.) hat. 
 - id ist Fremdschlüssel für die Tabelle 'community_moderator', 'comments', 'articles', und ggf. 'likes', 'reads'
 
