@@ -11,3 +11,7 @@
 - Datenbankentwurf steht.
 - Entwicklungsumgebung eingerichtet.
 - Models sollen erstellt werden.
+
+# Protokoll 3. Dez. 2021
+- Datenbankschema geklärt, steht in Wiki.
+- GitHub auf WSL neu konfiguriert. 
