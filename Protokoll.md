@@ -18,11 +18,9 @@
 
 # Protokoll 10. Dez. 2021
 - Die Modells korrigiert.
-- Über die Feature-Konzepte Gedanke konkreter machen.
+- Über die Feature Gedanke konkreter machen.
 - 'migrations' rein in die gitignore/DB-Konflikte gelöst.(__pycache__, db.sqlite3)
 - Issue #4 erstellt.
   - Dokumentation.
   - String Repräsentation.
   - Model Manager.
-
-
