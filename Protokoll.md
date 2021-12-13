@@ -15,3 +15,9 @@
 # Protokoll 3. Dez. 2021
 - Datenbankschema geklärt, steht in Wiki.
 - GitHub auf WSL neu konfiguriert. 
+
+# Protokoll 10. Dez. 2021
+- Die Modells korrigiert.
+- Über konkrete Feature Konzepte Gedanke machen.
+- 'migrations' rein in die gitignore/DB-Konflikte gelöst.(__pycache__, db.sqlite3)
+- 
