@@ -21,3 +21,8 @@
 - Über die Feature-Konzepte Gedanke konkreter machen.
 - 'migrations' rein in die gitignore/DB-Konflikte gelöst.(__pycache__, db.sqlite3)
 - Issue #4 erstellt.
+  - Dokumentation.
+  - String Repräsentation.
+  - Model Manager.
+
+
