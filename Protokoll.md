@@ -24,3 +24,9 @@
   - Dokumentation.
   - String Repräsentation.
   - Model Manager.
+
+# Protokoll 17. Dez. 2021
+- Erst wird die default-Model-Manager benutzt.
+- Ein paar Klassenmethoden sind geschrieben. Im Laufe der Entwicklung werden wir erkennen, welche weiteren Funktionen gebrauchen werden.
+- Issue #5 erstellt.
+  - Views erstellen.
