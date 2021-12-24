@@ -30,3 +30,7 @@
 - Ein paar Klassenmethoden sind geschrieben. Im Laufe der Entwicklung werden wir erkennen, welche weiteren Funktionen gebrauchen werden.
 - Issue #5 erstellt.
   - Views erstellen.
+
+# Protokoll 24. Dez. 2021
+- An den Views weitergearbeitet.
+  -  Dynamische Erstellung von Links(anker)
