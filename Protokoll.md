@@ -34,3 +34,5 @@
 # Protokoll 24. Dez. 2021
 - An den Views weitergearbeitet.
   -  Dynamische Erstellung von Links(anker)
+- Issue #6 erstellt.
+  - View für User Profile.
