@@ -36,3 +36,10 @@
   -  Dynamische Erstellung von Links(anker)
 - Issue #6 erstellt.
   - View für User Profile.
+
+# Protokoll 31. Dez. 2021
+- Eine neue Entscheidung!
+  - Wir benutzen 'default user class'! weil es cool ist.
+  - Users.objects -> User.objects
+  - Alle Views nachschauen nach den richtigen Attributen.
+  - login seite (View? Form?) erstellen
