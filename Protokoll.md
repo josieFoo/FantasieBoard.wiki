@@ -47,3 +47,4 @@
 # Protokoll 7. Jan. 2022
 - Sitzung fällt aus.
   - Der Umzug läuft weiter.
+  - new branch: 7-class-change
