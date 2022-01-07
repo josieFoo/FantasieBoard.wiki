@@ -43,3 +43,7 @@
   - Users.objects -> User.objects
   - Alle Views nachschauen nach den richtigen Attributen.
   - login seite (View? Form?) erstellen
+
+# Protokoll 7. Jan. 2022
+- Sitzung fällt aus.
+  - Der Umzug läuft weiter.
