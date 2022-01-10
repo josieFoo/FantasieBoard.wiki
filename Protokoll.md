@@ -48,3 +48,6 @@
 - Sitzung fällt aus.
   - Der Umzug läuft weiter.
   - new branch: 7-class-change
+
+# Protokoll 10. Jan. 2022
+- Issue #6, #7 geschlossen.
