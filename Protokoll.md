@@ -51,3 +51,12 @@
 
 # Protokoll 10. Jan. 2022
 - Issue #6, #7 geschlossen.
+
+# Protokoll 14. Jan. 2022
+-
+
+# Protokoll 21. Jan. 2022
+- Sitzung fällt aus.
+
+# Protokoll 28. Jan. 2022
+-
