@@ -53,7 +53,8 @@
 - Issue #6, #7 geschlossen.
 
 # Protokoll 14. Jan. 2022
--
+- 
+- neue TODO's: Admin Frontend
 
 # Protokoll 21. Jan. 2022
 - Sitzung fällt aus.
