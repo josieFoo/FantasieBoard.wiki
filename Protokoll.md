@@ -62,7 +62,5 @@
 # Protokoll 28. Jan. 2022
 - TODO's:
   - All user can edit Author id and Community id, even if there are initial values. Fix this.
-  - Redirect works not correctly. Fix this.
-- Notiz:
-  - In Views Fallunterscheidung,
-  - In Tamplates
+  - Redirect works not correctly. Fix this. Done.
+  -
