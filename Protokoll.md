@@ -70,3 +70,5 @@
   - pinned list in context
 - css/bootstrap
 - clean the codes.
+- admin frontend
+- community manager
