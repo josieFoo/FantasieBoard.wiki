@@ -65,4 +65,8 @@
   - Redirect works not correctly. Fix this. Done.
 
 # Protokoll 4. Feb. 2022
--
+- new issue opened
+  - Like
+  - pinned list in context
+- css/bootstrap
+- clean the codes.
