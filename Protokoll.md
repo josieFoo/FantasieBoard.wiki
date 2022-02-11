@@ -76,4 +76,4 @@
 # Protokoll 11. Feb. 2022
 - Finde heraus optimale Methode für Like-Feature
   - JS, mit oder ohne?
-- Auf allen Browserarten sieht nun gleich aus.
+
