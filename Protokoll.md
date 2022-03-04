@@ -79,7 +79,8 @@
 - TODO's: Like, admin frontend(community manager), test function, release
 
 # Protokoll 18. Feb. 2022
-- Like umplentiert (ohne JS)
+- Like implementiert (ohne JS)
+- redirect reworked
 
 # Protokoll 25. Feb. 2022
 - Admin Frontend
