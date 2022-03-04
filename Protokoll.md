@@ -77,3 +77,10 @@
 - Finde heraus optimale Methode für Like-Feature
   - JS, mit oder ohne? Mit! (Lernzweck)
 - TODO's: Like, admin frontend(community manager), test function, release
+
+# Protokoll 18. Feb. 2022
+
+# Protokoll 25. Feb. 2022
+
+# Protokoll 4. Mär. 2022
+- Releasetatik angeschaut
