@@ -81,6 +81,7 @@
 # Protokoll 18. Feb. 2022
 - Like implementiert (ohne JS)
 - redirect reworked
+- 404 Not Found behandelt
 
 # Protokoll 25. Feb. 2022
 - Admin Frontend
