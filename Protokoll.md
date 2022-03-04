@@ -79,12 +79,13 @@
 - TODO's: Like, admin frontend(community manager), test function, release
 
 # Protokoll 18. Feb. 2022
-- Like implementiert (ohne JS)
-- redirect reworked
+- Like mit counter, undo implementiert (ohne JS)
+- redirect/HTML/CSS reworked
 - 404 Not Found behandelt
 
 # Protokoll 25. Feb. 2022
-- Admin Frontend
+- Comments counter implementiert
+- Admin Frontend/Search Fields implementiert
 
 # Protokoll 4. Mär. 2022
 - Releasetatik angeschaut
