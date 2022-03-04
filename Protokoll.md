@@ -81,6 +81,7 @@
 # Protokoll 18. Feb. 2022
 
 # Protokoll 25. Feb. 2022
+- Admin Frontend
 
 # Protokoll 4. Mär. 2022
 - Releasetatik angeschaut
